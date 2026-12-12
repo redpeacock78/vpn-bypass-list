@@ -10,6 +10,7 @@ amebaowndme.com
 ameblo.jp
 bamgrid.com
 bucketeer.jp
+c-radiko.smartstream.ne.jp
 com.edgesuite.net
 disney-plus.net
 disneyplus.com
@@ -17,6 +18,7 @@ dogatch.jp
 dokusho-ojikan.jp
 ds-linear-abematv.akamaized.net
 ds-vod-abematv.akamaized.net
+f-radiko.smartstream.ne.jp
 fast.com
 gorin.jp
 hayabusa.dev
@@ -45,7 +47,10 @@ nflximg.net
 nflxsearch.net
 nflxso.net
 nflxvideo.net
+radiko-cf.com
+radiko.jp
 screens-lab.jp
+tf-f-rpaa-radiko.smartstream.ne.jp
 tver.co.jp
 tver.jp
 vod-abematv.akamaized.net

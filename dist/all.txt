@@ -25,6 +25,7 @@ awabank.co.jp
 bamgrid.com
 boj.or.jp
 bucketeer.jp
+c-radiko.smartstream.ne.jp
 chat.com
 chatbotclaude.com
 chatgpt.com
@@ -68,6 +69,7 @@ dokusho-ojikan.jp
 ds-linear-abematv.akamaized.net
 ds-vod-abematv.akamaized.net
 ea.com
+f-radiko.smartstream.ne.jp
 fast.com
 fukuibank.co.jp
 fukuokabank.co.jp
@@ -150,6 +152,8 @@ paypay-bank.co.jp
 paypay.ne.jp
 priconne-redive.jp
 production-openaicom-storage.azureedge.net
+radiko-cf.com
+radiko.jp
 rakuten-bank.co.jp
 resonabank.co.jp
 riotgames.com
@@ -162,7 +166,9 @@ screens-lab.jp
 searchgpt.com
 servd-anthropic-website.b-cdn.net
 sevenbank.co.jp
+shadowverse-wb.akamaized.net
 shadowverse-wb.com
+shadowverse-wb.jp
 shadowverse.jp
 shigagin.co.jp
 shikokubank.co.jp
@@ -182,6 +188,7 @@ steampowered.com
 stripe.com
 surugabank.co.jp
 tajimabank.co.jp
+tf-f-rpaa-radiko.smartstream.ne.jp
 tochigibank.co.jp
 tohobank.co.jp
 tohoku-bank.co.jp

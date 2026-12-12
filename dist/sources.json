@@ -56,7 +56,7 @@
         "license": "MIT"
       }
     ],
-    "count": 11
+    "count": 13
   },
   {
     "id": "netflix",
@@ -95,6 +95,20 @@
       {
         "format": "geosite",
         "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/tver",
+        "license": "MIT"
+      }
+    ],
+    "count": 5
+  },
+  {
+    "id": "radiko",
+    "category": "streaming",
+    "status": "official",
+    "evidence": "https://help.radiko.jp/--67aeb8238ada0835255d55df",
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/radiko",
         "license": "MIT"
       }
     ],
