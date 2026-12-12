@@ -1,0 +1,9 @@
+# Suffixes which must not be explicitly emitted. Shared IPs are still possible.
+adx.promo
+bluekai.com
+fout.jp
+gmossp-sp.jp
+i-mobile.co.jp
+datadoghq.com
+sentry.io
+qualtrics.com

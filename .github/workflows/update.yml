@@ -1,0 +1,32 @@
+name: Update VPN bypass lists
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['src/**', 'config/**', 'deno.json', '.github/workflows/update.yml']
+permissions:
+  contents: write
+concurrency:
+  group: vpn-bypass-list-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno task test
+      - run: deno task generate
+      - name: Commit changed lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update VPN bypass lists"
+          git push origin HEAD:${{ github.event.repository.default_branch }}

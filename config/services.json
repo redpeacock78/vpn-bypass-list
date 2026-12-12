@@ -1,0 +1,209 @@
+[
+  {
+    "id": "claude",
+    "category": "ai",
+    "status": "official",
+    "domains": [
+      "claude.ai",
+      "claude.com",
+      "anthropic.com",
+      "claudeusercontent.com"
+    ],
+    "evidence": "https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages",
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt",
+    "category": "ai",
+    "status": "candidate",
+    "domains": [
+      "chatgpt.com",
+      "openai.com",
+      "oaistatic.com",
+      "oaiusercontent.com"
+    ],
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "dmm",
+    "category": "games",
+    "status": "candidate",
+    "domains": [
+      "dmm.com",
+      "dmm.co.jp",
+      "dmmgames.co.jp",
+      "dmmapis.com"
+    ],
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/dmm",
+        "license": "MIT",
+        "skipIncludes": [
+          "dmm-porn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cygames",
+    "category": "games",
+    "status": "candidate",
+    "domains": [
+      "cygames.co.jp",
+      "cygames.com",
+      "umamusume.jp",
+      "granbluefantasy.jp",
+      "priconne-redive.jp",
+      "shadowverse.jp",
+      "shadowverse-wb.com",
+      "umamusume.akamaized.net"
+    ],
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cygames",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "netflix",
+    "category": "streaming",
+    "status": "official",
+    "domains": [
+      "netflix.com",
+      "nflxvideo.net",
+      "nflximg.net",
+      "nflxso.net"
+    ],
+    "evidence": "https://help.netflix.com/node/277",
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/netflix",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "abema",
+    "category": "streaming",
+    "status": "candidate",
+    "domains": [
+      "abema.tv",
+      "abema.io",
+      "abema-tv.com",
+      "abematv.akamaized.net"
+    ],
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/abema",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "tver",
+    "category": "streaming",
+    "status": "candidate",
+    "domains": [
+      "tver.jp",
+      "tver.co.jp"
+    ],
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/tver",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "disney",
+    "category": "streaming",
+    "status": "candidate",
+    "domains": [
+      "disneyplus.com",
+      "disney-plus.net",
+      "bamgrid.com"
+    ],
+    "evidence": null,
+    "sources": []
+  },
+  {
+    "id": "jp-banks",
+    "category": "banking",
+    "status": "candidate",
+    "domains": [
+      "mufg.jp",
+      "smbc.co.jp",
+      "mizuhobank.co.jp",
+      "jp-bank.japanpost.jp",
+      "rakuten-bank.co.jp"
+    ],
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-bank-jp",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "payments",
+    "category": "payment",
+    "status": "candidate",
+    "domains": [
+      "paypal.com",
+      "paypay.ne.jp",
+      "stripe.com"
+    ],
+    "evidence": null,
+    "sources": []
+  },
+  {
+    "id": "telecom-jp",
+    "category": "telecom",
+    "status": "candidate",
+    "domains": [
+      "docomo.ne.jp",
+      "au.com",
+      "softbank.jp"
+    ],
+    "evidence": null,
+    "sources": []
+  },
+  {
+    "id": "gaming-global",
+    "category": "games",
+    "status": "candidate",
+    "domains": [
+      "steampowered.com",
+      "steamcommunity.com",
+      "ea.com",
+      "riotgames.com"
+    ],
+    "evidence": null,
+    "sources": []
+  }
+]

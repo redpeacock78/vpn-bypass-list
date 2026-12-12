@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "generate": "deno run --no-lock --allow-read=config,dist --allow-write=dist --allow-net=raw.githubusercontent.com src/generate.ts",
+    "test": "deno test --no-lock src/"
+  },
+  "imports": {
+    "tldts": "npm:tldts@6.1.86"
+  }
+}
