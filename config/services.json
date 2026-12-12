@@ -71,7 +71,9 @@
       "priconne-redive.jp",
       "shadowverse.jp",
       "shadowverse-wb.com",
-      "umamusume.akamaized.net"
+      "umamusume.akamaized.net",
+      "shadowverse-wb.jp",
+      "shadowverse-wb.akamaized.net"
     ],
     "evidence": null,
     "sources": [
@@ -133,6 +135,26 @@
       {
         "format": "geosite",
         "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/tver",
+        "license": "MIT"
+      }
+    ]
+  },
+  {
+    "id": "radiko",
+    "category": "streaming",
+    "status": "official",
+    "domains": [
+      "radiko.jp",
+      "radiko-cf.com",
+      "f-radiko.smartstream.ne.jp",
+      "c-radiko.smartstream.ne.jp",
+      "tf-f-rpaa-radiko.smartstream.ne.jp"
+    ],
+    "evidence": "https://help.radiko.jp/--67aeb8238ada0835255d55df",
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/radiko",
         "license": "MIT"
       }
     ]
