@@ -1,0 +1,149 @@
+[
+  {
+    "id": "claude",
+    "category": "ai",
+    "status": "official",
+    "evidence": "https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages",
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic",
+        "license": "MIT"
+      }
+    ],
+    "count": 19
+  },
+  {
+    "id": "chatgpt",
+    "category": "ai",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
+        "license": "MIT"
+      }
+    ],
+    "count": 22
+  },
+  {
+    "id": "dmm",
+    "category": "games",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/dmm",
+        "license": "MIT",
+        "skipIncludes": [
+          "dmm-porn"
+        ]
+      }
+    ],
+    "count": 6
+  },
+  {
+    "id": "cygames",
+    "category": "games",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cygames",
+        "license": "MIT"
+      }
+    ],
+    "count": 11
+  },
+  {
+    "id": "netflix",
+    "category": "streaming",
+    "status": "official",
+    "evidence": "https://help.netflix.com/node/277",
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/netflix",
+        "license": "MIT"
+      }
+    ],
+    "count": 24
+  },
+  {
+    "id": "abema",
+    "category": "streaming",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/abema",
+        "license": "MIT"
+      }
+    ],
+    "count": 20
+  },
+  {
+    "id": "tver",
+    "category": "streaming",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/tver",
+        "license": "MIT"
+      }
+    ],
+    "count": 5
+  },
+  {
+    "id": "disney",
+    "category": "streaming",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [],
+    "count": 3
+  },
+  {
+    "id": "jp-banks",
+    "category": "banking",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [
+      {
+        "format": "geosite",
+        "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-bank-jp",
+        "license": "MIT"
+      }
+    ],
+    "count": 84
+  },
+  {
+    "id": "payments",
+    "category": "payment",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [],
+    "count": 3
+  },
+  {
+    "id": "telecom-jp",
+    "category": "telecom",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [],
+    "count": 3
+  },
+  {
+    "id": "gaming-global",
+    "category": "games",
+    "status": "candidate",
+    "evidence": null,
+    "sources": [],
+    "count": 4
+  }
+]

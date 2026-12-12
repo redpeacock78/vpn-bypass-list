@@ -1,0 +1,3 @@
+paypal.com
+paypay.ne.jp
+stripe.com
